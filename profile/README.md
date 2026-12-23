@@ -1,4 +1,7 @@
-<img src="StretchOctet.svg" alt="Octet, a raccoon mascot stretching" width="280">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="StretchOctet-dark.svg">
+  <img src="StretchOctet.svg" alt="Octet, a raccoon mascot stretching" width="280">
+</picture>
 
 # Octet Labs
 
