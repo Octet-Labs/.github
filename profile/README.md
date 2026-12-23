@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="StretchOctet.svg" alt="Octet, a raccoon mascot stretching" width="280">
-</p>
+<img src="StretchOctet.svg" alt="Octet, a raccoon mascot stretching" width="280">
 
 # Octet Labs
 
