@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="StretchOctet-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Octet-Labs/.github/main/profile/StretchOctet-dark.svg?v=2">
   <img src="StretchOctet.svg" alt="Octet, a raccoon mascot stretching" width="280">
 </picture>
 
